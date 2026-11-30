@@ -6,7 +6,7 @@
 'Hola profe pongame 10'
 ### Nota: la salida pegada no coincide con lo que imprime tu código (mayúscula); revisa qué da realmente a+str(b).
 2. De qué tipo son las variables justifica la respuesta (1.5 puntos)
- a = "1"
+ a = "1" str
  b = 1.0
  c = 1.5 + True
  d = 1.5 + 2.5
